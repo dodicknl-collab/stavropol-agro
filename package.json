@@ -1,0 +1,11 @@
+{
+  "name": "stavropol-agro",
+  "version": "1.0.0",
+  "description": "Сайт продажи сельхозтехники в Ставропольском крае",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {}
+}
